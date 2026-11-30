@@ -1,0 +1,27 @@
+FROM maven:3.9-eclipse-temurin-17 AS build
+
+WORKDIR /src
+
+COPY backend/pom.xml .
+COPY backend/src ./src
+
+COPY frontend/index.html ./src/main/resources/static/
+COPY frontend/style.css ./src/main/resources/static/
+COPY frontend/app.js ./src/main/resources/static/
+COPY frontend/assets ./src/main/resources/static/assets/
+
+RUN mvn -B verify
+
+FROM eclipse-temurin:17-jre
+
+WORKDIR /app
+
+COPY --from=build /src/target/mimi-backend-2.0.0.jar app.jar
+
+RUN mkdir -p /data
+
+ENV MIMI_DB=/data/tecpro.db
+
+EXPOSE 8080
+
+ENTRYPOINT ["java", "-jar", "app.jar"]
