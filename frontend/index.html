@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Stockem ✦ | Gestión inteligente</title>
+
+    <link rel="icon" href="assets/logo.webp" type="image/webp">
+    <link rel="stylesheet" href="style.css">
+
+    <script defer src="app.js"></script>
+
+</head>
+
+<body>
+
+<!-- =========================================
+     01. INICIO DE SESIÓN
+========================================== -->
+
+<section id="login" class="login">
+
+    <!-- Ilustración principal -->
+
+    <div class="login-art">
+
+        <img src="assets/login.webp"
+             alt="Ilustración Stockem">
+
+        <div class="art-label">
+
+            Stockem ✦
+
+            <p>Organiza hoy. Crece mañana.</p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Formulario de acceso -->
+
+    <div class="login-form">
+
+        <!-- Logo Stockem -->
+
+        <div class="brand">
+
+            <img src="assets/logo.webp"
+                 alt="Logo Stockem">
+
+            <b>Stock<span>em ✦</span></b>
+
+        </div>
+
+        <small class="eyebrow">
+            TU ESPACIO DE TRABAJO
+        </small>
+
+        <h1>Welcome back.</h1>
+
+        <p>
+            Gestiona mejor tu inventario,
+            ventas y proveedores.
+        </p>
+
+
+        <!-- Credenciales -->
+
+        <form id="loginForm">
+
+            <label>
+                Usuario
+
+                <input
+                        type="text"
+                        name="usuario"
+                        autocomplete="username"
+                        placeholder="Tu usuario"
+                        required>
+            </label>
+
+            <label>
+                Contraseña
+
+                <input
+                        type="password"
+                        name="clave"
+                        autocomplete="current-password"
+                        placeholder="Tu contraseña"
+                        required>
+            </label>
+
+            <button type="submit" class="primary">
+                Iniciar sesión →
+            </button>
+
+            <p id="loginError"
+               role="alert"
+               class="error">
+            </p>
+
+        </form>
+
+        <small>
+            Gestión inteligente · Versión web 2.0
+        </small>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     02. APLICACIÓN PRINCIPAL
+========================================== -->
+
+<section id="app" class="app hidden">
+
+
+    <!-- =====================================
+         03. MENÚ LATERAL
+    ====================================== -->
+
+    <aside>
+
+        <!-- Identidad visual -->
+
+        <div class="brand">
+
+            <img src="assets/logo.webp"
+                 alt="Logo Stockem">
+
+            <b>Stock<span>em ✦</span></b>
+
+        </div>
+
+        <small class="eyebrow">
+            STOCKEM WORKSPACE
+        </small>
+
+
+        <!-- Navegación principal -->
+
+        <nav id="nav">
+
+            <button
+                    type="button"
+                    data-page="home"
+                    class="active">
+
+                ◈ &nbsp; Inicio
+
+            </button>
+
+            <button
+                    type="button"
+                    data-page="products">
+
+                ▦ &nbsp; Inventario
+
+            </button>
+
+            <button
+                    type="button"
+                    data-page="shop">
+
+                ▤ &nbsp; Tienda
+
+            </button>
+
+            <button
+                    type="button"
+                    data-page="suppliers">
+
+                ♧ &nbsp; Proveedores
+
+            </button>
+
+            <button
+                    type="button"
+                    data-page="sales">
+
+                ☷ &nbsp; Registros
+
+            </button>
+
+            <button
+                    type="button"
+                    data-page="reports">
+
+                ▥ &nbsp; Reportes
+
+            </button>
+
+        </nav>
+
+
+        <!-- Cerrar sesión -->
+
+        <div class="aside-foot">
+
+            <small>CONTROL DE INVENTARIO</small>
+
+            <button type="button" id="logout">
+                Cerrar sesión ↗
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================
+         04. CONTENIDO PRINCIPAL
+    ====================================== -->
+
+    <main>
+
+        <!-- Encabezado -->
+
+        <header>
+
+            <div>
+
+                <small id="crumb">
+                    STOCKEM / INICIO
+                </small>
+
+                <h1 id="title">
+                    Panel general
+                </h1>
+
+            </div>
+
+
+            <!-- Perfil del administrador -->
+
+            <div class="profile">
+
+                <span class="avatar">S</span>
+
+                <div>
+
+                    <b id="username"></b>
+
+                    <small>Cuenta activa</small>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- Notificaciones -->
+
+        <div id="notice" role="status"></div>
+
+
+        <!-- Contenido dinámico generado por app.js -->
+
+        <div id="content"></div>
+
+
+        <!-- Pie de página -->
+
+        <footer>
+            Stockem ✦ · Java + SQLite · 2026
+        </footer>
+
+    </main>
+
+</section>
+
+
+<!-- =========================================
+     05. VENTANAS EMERGENTES
+========================================== -->
+
+<dialog id="modal">
+
+    <div id="modalContent"></div>
+
+    <button
+            type="button"
+            id="closeModal"
+            class="secondary">
+
+        Cerrar
+
+    </button>
+
+</dialog>
+
+
+<!-- =========================================
+     06. IMPRESIÓN DE BOLETAS
+========================================== -->
+
+<div id="printArea"></div>
+
+</body>
+
+</html>

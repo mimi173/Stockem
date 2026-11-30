@@ -1,0 +1,19 @@
+services:
+  backend:
+    build: ./backend
+    environment:
+      MIMI_DB: /data/tecpro.db
+      MIMI_SEED_DEMO: ${MIMI_SEED_DEMO:-true}
+      MIMI_DEMO_PASSWORD: ${MIMI_DEMO_PASSWORD:-MimiDemo2026!}
+    volumes:
+      - ./database:/data
+    expose:
+      - '8080'
+    restart: unless-stopped
+  frontend:
+    build: ./frontend
+    depends_on:
+      - backend
+    ports:
+      - '127.0.0.1:3000:80'
+    restart: unless-stopped

@@ -1,0 +1,35 @@
+:root{--ink:#252238;--muted:#746d85;--purple:#7251b5;--lilac:#e9dff9;--blue:#e4eafa;--cream:#faf8f3;--line:#e7e1ed;--white:#fff;--danger:#aa3550}*{box-sizing:border-box}body{margin:0;font:15px/1.55 Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:#f7f5fa}button,input,select{font:inherit}button{cursor:pointer;border:0;border-radius:10px;padding:10px 15px;font-weight:600;color:var(--ink);background:#eeeaf5}button:hover{filter:brightness(.97)}button:disabled{opacity:.5;cursor:not-allowed}input,select{width:100%;border:1px solid var(--line);background:white;border-radius:10px;padding:11px;color:var(--ink)}input:focus,select:focus{outline:2px solid #a895d7;outline-offset:1px}label{display:grid;gap:6px;font-size:13px;font-weight:600}form{display:grid;gap:15px}h1,h2,h3,p{margin:0}h1{font-size:30px;letter-spacing:-1.2px;line-height:1.2}h2{font-size:20px;letter-spacing:-.4px}p,small{color:var(--muted)}.hidden{display:none!important}.brand{display:flex;gap:9px;align-items:center;letter-spacing:-.5px;font-size:17px}.brand img{width:40px;height:40px;border-radius:10px;object-fit:cover}.brand span{color:var(--purple)}.eyebrow{font-size:10px;letter-spacing:2px;font-weight:700;display:block}.login{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;padding:25px;gap:30px;background:var(--cream)}.login-art{position:relative;overflow:hidden;border-radius:25px;min-height:540px;background:#dcd0ee}.login-art img{width:100%;height:100%;position:absolute;object-fit:cover;object-position:center}.art-label{position:absolute;bottom:24px;left:24px;right:24px;background:#fffdf4ed;padding:20px;border-radius:16px;font-size:12px;font-weight:bold;letter-spacing:2px}.art-label p{font-size:19px;letter-spacing:0;color:var(--ink)}.login-form{max-width:440px;width:100%;margin:auto;padding:25px;display:grid;gap:20px}.login-form h1{font-size:47px}.primary{background:var(--ink);color:white}.secondary{background:var(--lilac)}.error{color:var(--danger)}.app{display:grid;grid-template-columns:245px minmax(0,1fr);min-height:100vh}aside{position:sticky;top:0;height:100vh;background:#fff;border-right:1px solid var(--line);padding:24px 17px;display:flex;flex-direction:column;gap:26px}nav{display:grid;gap:8px}nav button{text-align:left;background:transparent;font-weight:500;color:var(--muted)}nav button.active{color:#57369c;background:var(--lilac);font-weight:700}.aside-foot{margin-top:auto;display:grid;gap:10px}.aside-foot small{font-size:10px;letter-spacing:1px}main{padding:32px;max-width:1600px;width:100%;margin:auto;align-self:start}header{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:25px}header small{font-size:10px;letter-spacing:1px}header h1{margin-top:4px}.profile{display:flex;align-items:center;gap:10px}.profile small{display:block}.avatar{display:grid;place-items:center;width:40px;height:40px;background:var(--lilac);border-radius:50%;color:var(--purple);font-weight:bold}.hero{background:linear-gradient(115deg,#ddd0f6,#e1e9fb);padding:28px;border-radius:19px;margin-bottom:18px}.hero h2{font-size:28px;margin:5px 0}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}.metric,.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:18px}.metric strong{display:block;font-size:27px;letter-spacing:-1px;margin-top:5px}.metric small{font-size:12px}.panel{margin-bottom:18px}.panel-head,.toolbar,.actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.panel-head{justify-content:space-between;margin-bottom:16px}.toolbar input{max-width:350px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap}th{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);background:#f6f3fa}td,th{padding:12px;border-bottom:1px solid var(--line)}td button{font-size:12px;padding:6px 9px}.danger{color:var(--danger);background:#fae8ec}.tag{display:inline-block;padding:4px 10px;border-radius:20px;background:#eee9f7;font-size:12px}.tag.low{background:#ffeedc;color:#8b5415}.tag.good{background:#e3f4e9;color:#267247}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.span{grid-column:1/-1}.empty{text-align:center;color:var(--muted);padding:24px}.total{font-size:26px;font-weight:700;letter-spacing:-.5px}.notice{padding:12px 16px;border-radius:10px;margin-bottom:15px;background:#e2f2e7;color:#245b38}.notice.bad{background:#fce6ec;color:#982d48}dialog{border:1px solid var(--line);border-radius:18px;max-width:min(620px,92vw);width:100%;padding:25px;color:var(--ink)}dialog::backdrop{background:#25223880}dialog #closeModal{margin-top:16px}footer{color:var(--muted);font-size:12px;margin-top:25px}#printArea{display:none}.bar{height:10px;background:var(--lilac);border-radius:8px;overflow:hidden;margin:6px 0 13px}.bar span{display:block;height:100%;background:var(--purple);border-radius:8px}@media(max-width:950px){.app{grid-template-columns:185px 1fr}aside{padding:18px 10px}.brand{font-size:14px}.metrics{grid-template-columns:repeat(2,1fr)}main{padding:20px}.two{grid-template-columns:1fr}}@media(max-width:650px){.login{grid-template-columns:1fr;padding:12px}.login-art{min-height:235px}.login-form h1{font-size:35px}.app{display:block}aside{height:auto;position:static;gap:10px}nav{display:flex;overflow:auto}nav button{white-space:nowrap}.aside-foot{display:none}main{padding:14px}.profile{display:none}.form-grid{grid-template-columns:1fr}.metrics{gap:8px}.metric{padding:12px}.metric strong{font-size:22px}}@media print{body>*{display:none!important}#printArea{display:block!important;color:#000;font:14px Arial}#printArea table{white-space:normal}#printArea h2{font-size:24px}#printArea td,#printArea th{border-bottom:1px solid #ccc}}
+@media(max-width:650px){.aside-foot{display:flex;justify-content:flex-end}.aside-foot small{display:none}.aside-foot button{font-size:12px;padding:6px 10px}}
+/* STOCKEM | FORMULARIO DE PRODUCTOS */
+
+.code-hint {
+    color: #7251b5;
+    font-size: 11px;
+    font-weight: 500;
+}
+
+#categoriaSelect {
+    cursor: pointer;
+    background-color: #faf8f3;
+    border: 1px solid #d8c7f0;
+}
+
+#categoriaSelect:focus {
+    border-color: #7251b5;
+}
+
+#nuevaCategoriaBox {
+    background: #f5effb;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px dashed #bda6e1;
+}
+
+#editForm input[readonly] {
+    background: #f4f0f9;
+    color: #7251b5;
+}
+
+.hidden {
+    display: none !important;
+}
